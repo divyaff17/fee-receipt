@@ -86,24 +86,34 @@ export const ReceiptPreview = ({ formData }: ReceiptPreviewProps) => {
       
       {/* Header */}
       <div className="relative flex items-center justify-center gap-6 mb-8">
-        {/* Enhanced SSI Symbol with Yellow Circle Background */}
-        <div className="relative flex items-center justify-center">
-          {/* Yellow Circle Background */}
-          <div className="absolute w-20 h-20 rounded-full" style={{ 
-            backgroundColor: '#FFD700',
-            zIndex: 0,
-            boxShadow: 'none'
-          }}></div>
-          {/* SSI Text - Black */}
-          <div className="text-4xl font-black relative z-10" style={{ 
+        {/* Professional SSI Symbol - Yellow Circle with SSI Text */}
+        <div className="flex items-center justify-center rounded-full" style={{ 
+          width: '80px',
+          height: '80px',
+          backgroundColor: '#FFD700',
+          border: '2px solid #000000',
+          boxShadow: 'none',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          padding: '0',
+          margin: '0',
+          position: 'relative'
+        }}>
+          <span style={{
             fontFamily: 'Arial, Helvetica, sans-serif',
             color: '#000000',
-            letterSpacing: '3px',
+            fontSize: '28px',
             fontWeight: 900,
-            lineHeight: '1'
-          }}>
-            SSI
-          </div>
+            letterSpacing: '4px',
+            lineHeight: '1',
+            display: 'block',
+            margin: '0',
+            padding: '0',
+            textAlign: 'center',
+            verticalAlign: 'middle',
+            transform: 'translateY(1px)'
+          }}>SSI</span>
         </div>
         
         <div className="flex-1 text-center">
